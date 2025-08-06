@@ -2,7 +2,7 @@ import React, { useState, useEffect, useRef } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { useLanguage, Language } from '../../contexts/LanguageContext';
 import './Navbar.scss';
-
+import logoAlatau from '../images/logoalatau.png';
 const Navbar: React.FC = () => {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const [isLanguageMenuOpen, setIsLanguageMenuOpen] = useState(false);
@@ -54,10 +54,10 @@ const Navbar: React.FC = () => {
 
   const getFlagForLanguage = (lang: Language) => {
     switch (lang) {
-      case 'RU': return '🇷🇺';
-      case 'KZ': return '🇰🇿';
-      case 'EN': return '🇺🇸';
-      default: return '🇰🇿';
+      case 'RU': return '';
+      case 'KZ': return '';
+      case 'EN': return '';
+      default: return '';
     }
   };
 
@@ -65,7 +65,7 @@ const Navbar: React.FC = () => {
     <nav className="navbar">
       <div className="navbar__container">
         <Link to="/" className="navbar__logo">
-          <img src="/assets/images/logoalatau.png" alt="Alatau Packaging" className="navbar__logo-img" />
+          <img src={logoAlatau} alt="Alatau Packaging" className="navbar__logo-img" />
           <div className="navbar__logo-text">
             <div className="navbar__logo-title">ALATAU</div>
             <div className="navbar__logo-subtitle">PACKAGING</div>
@@ -121,21 +121,21 @@ const Navbar: React.FC = () => {
                   className={`navbar__language-option ${currentLanguage === 'RU' ? 'navbar__language-option--active' : ''}`}
                   onClick={() => changeLanguage('RU')}
                 >
-                  <span className="navbar__language-flag">🇷🇺</span>
+                  <span className="navbar__language-flag"></span>
                   <span>RU</span>
                 </button>
                 <button 
                   className={`navbar__language-option ${currentLanguage === 'KZ' ? 'navbar__language-option--active' : ''}`}
                   onClick={() => changeLanguage('KZ')}
                 >
-                  <span className="navbar__language-flag">🇰🇿</span>
+                  <span className="navbar__language-flag"></span>
                   <span>KZ</span>
                 </button>
                 <button 
                   className={`navbar__language-option ${currentLanguage === 'EN' ? 'navbar__language-option--active' : ''}`}
                   onClick={() => changeLanguage('EN')}
                 >
-                  <span className="navbar__language-flag">🇺🇸</span>
+                  <span className="navbar__language-flag"></span>
                   <span>EN</span>
                 </button>
               </div>

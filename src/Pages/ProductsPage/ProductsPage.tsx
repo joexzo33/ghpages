@@ -7,6 +7,7 @@ import Footer from '../../components/Footer/Footer';
 import { useLanguage, TranslationKeys } from '../../contexts/LanguageContext';
 import './ProductsPage.scss';
 
+
 gsap.registerPlugin(ScrollTrigger);
 
 // Данные продукции
@@ -346,23 +347,7 @@ const ProductsPage: React.FC = () => {
                 </div>
               </div>
               
-              <div className="hero-cta">
-                <button className="cta-primary">
-                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
-                    <path d="M21 15A2 2 0 0 1 19 17H7L3 13V10A2 2 0 0 1 5 8H15L19 12H21A2 2 0 0 1 21 14V15Z" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
-                  </svg>
-                  {t('products.hero.cta.catalog')}
-                </button>
-                <button className="cta-secondary">
-                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
-                    <path d="M22 16.92V3A2 2 0 0 0 20 1H4A2 2 0 0 0 2 3V16.92A2 2 0 0 0 4.11 19L12 21L19.89 19A2 2 0 0 0 22 16.92Z" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
-                    <path d="M6 7L18 7" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
-                    <path d="M6 11L18 11" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
-                    <path d="M6 15L10 15" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
-                  </svg>
-                  {t('products.hero.cta.consultation')}
-                </button>
-              </div>
+
             </div>
             
             <div className="hero-right">

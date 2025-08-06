@@ -618,8 +618,11 @@
 
 .info-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(2, 1fr);
   gap: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  align-items: start;
   
   .info-card {
     background: linear-gradient(135deg, #ffffff 0%, #f8f9fa 50%, #ffffff 100%);
@@ -633,6 +636,10 @@
     position: relative;
     overflow: hidden;
     text-align: center;
+    min-height: 280px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
     
     &::before {
       content: '';
@@ -721,8 +728,14 @@
         }
       }
     }
+    
+    &.span-full {
+      grid-column: 1 / -1;
+      min-height: 200px;
+    }
   }
 }
+  
 
 // === КАРТА И ДОПОЛНИТЕЛЬНАЯ ИНФОРМАЦИЯ ===
 .map-section {
@@ -894,6 +907,12 @@
   
   .info-grid {
     grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+    
+    .info-card {
+      min-height: 250px;
+      padding: 2rem 1.5rem;
+    }
   }
   
   .map-container {
@@ -956,6 +975,7 @@
     
     .info-card {
       padding: 2rem 1.5rem;
+      min-height: 220px;
       
       .info-icon {
         width: 50px;
@@ -968,6 +988,10 @@
       
       .info-content p {
         font-size: 0.9rem;
+      }
+      
+      &.span-full {
+        min-height: 180px;
       }
     }
   }

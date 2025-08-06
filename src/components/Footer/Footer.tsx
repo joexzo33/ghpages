@@ -1,6 +1,7 @@
 import React from 'react';
 import './Footer.scss';
 import { useLanguage } from '../../contexts/LanguageContext';
+import logoAlatau from '../images/logoalatau.png';
 
 const Footer: React.FC = () => {
   const { t } = useLanguage();
@@ -17,7 +18,7 @@ const Footer: React.FC = () => {
           {/* Logo and Newsletter Section */}
           <div className="footer__column">
             <div className="footer__logo">
-              <img src="/assets/images/logoalatau.png" alt="Alatau Packaging" className="footer__logo-img" />
+              <img src={logoAlatau} alt="Alatau Packaging" className="footer__logo-img" />
               <div className="footer__logo-text">
                 <div className="footer__logo-title">ALATAU</div>
                 <div className="footer__logo-subtitle">PACKAGING</div>

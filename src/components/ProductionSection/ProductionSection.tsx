@@ -1,7 +1,7 @@
 import React, { useRef, useEffect } from 'react';
 import { useNavigate } from 'react-router-dom';
 import Button from '../Button/Button';
-import { useLanguage } from '../../contexts/LanguageContext';
+import { useLanguage, TranslationKeys } from '../../contexts/LanguageContext';
 
 // Базовые данные для линий производства (без переводов)
 const baseProductionLines = [
@@ -26,16 +26,16 @@ const baseProductionLines = [
 ];
 
 // Функция для получения переведенных данных линий производства
-const getProductionLines = (t: (key: string) => string) => {
+const getProductionLines = (t: (key: keyof TranslationKeys) => string) => {
   return baseProductionLines.map(line => {
-    const titleKey = `production.${line.id}.title`;
-    const descriptionKey = `production.${line.id}.description`;
+    const titleKey = `production.${line.id}.title` as keyof TranslationKeys;
+    const descriptionKey = `production.${line.id}.description` as keyof TranslationKeys;
     const specKeys = [
       `production.${line.id}.spec1`,
       `production.${line.id}.spec2`,
       `production.${line.id}.spec3`,
       `production.${line.id}.spec4`
-    ];
+    ] as (keyof TranslationKeys)[];
 
     return {
       title: t(titleKey),

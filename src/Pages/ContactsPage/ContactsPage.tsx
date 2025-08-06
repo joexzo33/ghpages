@@ -6,6 +6,7 @@ import Footer from '../../components/Footer/Footer';
 import Map from '../../components/Map/Map';
 import { useLanguage } from '../../contexts/LanguageContext';
 import './ContactsPage.scss';
+import logoAlatau from '../../components/images/logoalatau.png';
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -109,7 +110,7 @@ const ContactsPage: React.FC<ContactsPageProps> = ({ onBackToHome }) => {
           <div className="contacts-intro">
             <div className="intro-content">
               <div className="company-badge">
-                <img src="/assets/images/logoalatau.png" alt="Alatau Packaging" className="company-badge-img" />
+                <img src={logoAlatau} alt="Alatau Packaging" className="company-badge-img" />
                 <div className="company-badge-text">
                   <div className="company-badge-title">ALATAU</div>
                   <div className="company-badge-subtitle">PACKAGING</div>
@@ -270,7 +271,7 @@ const ContactsPage: React.FC<ContactsPageProps> = ({ onBackToHome }) => {
               </div>
             </div>
 
-            <div className="info-card">
+            <div className="info-card span-full">
               <div className="info-icon">
                 <svg width="48" height="48" viewBox="0 0 24 24" fill="none">
                   <path d="M9 12L11 14L15 10M21 12C21 16.9706 16.9706 21 12 21C7.02944 21 3 16.9706 3 12C3 7.02944 7.02944 3 12 3C16.9706 3 21 7.02944 21 12Z" stroke="currentColor" strokeWidth="2"/>
@@ -283,7 +284,7 @@ const ContactsPage: React.FC<ContactsPageProps> = ({ onBackToHome }) => {
               </div>
             </div>
 
-            <div className="info-card">
+            <div className="info-card span-full">
               <div className="info-icon">
                 <svg width="48" height="48" viewBox="0 0 24 24" fill="none">
                   <path d="M6 2L3 6V20A2 2 0 0 0 5 22H19A2 2 0 0 0 21 20V6L18 2H6Z" stroke="currentColor" strokeWidth="2"/>
@@ -298,7 +299,7 @@ const ContactsPage: React.FC<ContactsPageProps> = ({ onBackToHome }) => {
               </div>
             </div>
 
-            <div className="info-card">
+            <div className="info-card span-full">
               <div className="info-icon">
                 <svg width="48" height="48" viewBox="0 0 24 24" fill="none">
                   <path d="M12 2L15.09 8.26L22 9L17 14.74L18.18 21.02L12 17.77L5.82 21.02L7 14.74L2 9L8.91 8.26L12 2Z" stroke="currentColor" strokeWidth="2"/>
@@ -308,20 +309,6 @@ const ContactsPage: React.FC<ContactsPageProps> = ({ onBackToHome }) => {
               <div className="info-content">
                 <p><strong>{t('contacts.info.oked.value')}</strong></p>
                 <p>{t('contacts.info.oked.description')}</p>
-              </div>
-            </div>
-
-            <div className="info-card">
-              <div className="info-icon">
-                <svg width="48" height="48" viewBox="0 0 24 24" fill="none">
-                  <path d="M16 21V19A2 2 0 0 0 14 17H10A2 2 0 0 0 8 19V21" stroke="currentColor" strokeWidth="2"/>
-                  <circle cx="12" cy="7" r="4" stroke="currentColor" strokeWidth="2"/>
-                </svg>
-              </div>
-              <h3>{t('contacts.info.krp.title')}</h3>
-              <div className="info-content">
-                <p><strong>{t('contacts.info.krp.value')}</strong></p>
-                <p>{t('contacts.info.krp.description')}</p>
               </div>
             </div>
           </div>
